@@ -2,52 +2,32 @@
 PRODUCT_COPY_FILES += \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/bitra_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/bitra_default_sensors.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/bitra_lsm6dst_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/bitra_lsm6dst_0.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/bitra_stk3x3x.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/bitra_stk3x3x.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/dynamic_sensors.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/lito_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/lito_default_sensors.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_amd.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_amd.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_amd_sw_disabled.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_amd_sw_disabled.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_amd_sw_enabled.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_amd_sw_enabled.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_aont.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_aont.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_basic_gestures.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_basic_gestures.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_bring_to_ear.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_bring_to_ear.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_ccd.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_ccd.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_ccd_v2_walk.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_ccd_v2_walk.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_ccd_v3_1_walk.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_ccd_v3_1_walk.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_ccd_v3_walk.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_ccd_v3_walk.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_cm.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_cm.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_dae.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_dae.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_device_orient.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_device_orient.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_diag_filter.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_diag_filter.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_direct_channel.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_direct_channel.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_distance_bound.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_distance_bound.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_dpc.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_dpc.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_facing.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_facing.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_fmv.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_fmv.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_fmv_legacy.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_fmv_legacy.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_geomag_rv.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_geomag_rv.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_gyro_cal.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_gyro_cal.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_heart_rate.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_heart_rate.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_mag_cal.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_mag_cal.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_mag_cal_legacy.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_mag_cal_legacy.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_multishake.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_multishake.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_pedometer.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_pedometer.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_rmd.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_rmd.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_rotv.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_rotv.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_smd.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_smd.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_tilt.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_tilt.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_tilt_sw_disabled.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_tilt_sw_disabled.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_tilt_sw_enabled.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_tilt_sw_enabled.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_tilt_to_wake.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_tilt_to_wake.json \
-    vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/config/sns_wrist_pedo.json:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/sns_wrist_pedo.json \
     vendor/onyx/Go7ml/proprietary/vendor/etc/hexagonrpcd-root/sensors/sns_reg.conf:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/sns_reg.conf \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/ath10k/WCN3990/hw1.0/board.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath10k/WCN3990/hw1.0/board.bin \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/ath10k/WCN3990/hw1.0/firmware-5.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath10k/WCN3990/hw1.0/firmware-5.bin \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/aw87390_acf.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw87390_acf.bin \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/eink_waveform.wbf:$(TARGET_COPY_OUT_VENDOR)/firmware/eink_waveform.wbf \
-    vendor/onyx/Go7ml/proprietary/vendor/firmware/qca/apbtfw10.tlv:$(TARGET_COPY_OUT_VENDOR)/firmware/qca/apbtfw10.tlv \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/qca/apbtfw11.tlv:$(TARGET_COPY_OUT_VENDOR)/firmware/qca/apbtfw11.tlv \
-    vendor/onyx/Go7ml/proprietary/vendor/firmware/qca/apnv10.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qca/apnv10.bin \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/qca/apnv11.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qca/apnv11.bin \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/qcom/a619_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/a619_gmu.bin \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/qcom/a630_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/a630_sqe.fw \
