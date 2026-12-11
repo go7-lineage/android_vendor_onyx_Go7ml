@@ -34,5 +34,6 @@ PRODUCT_COPY_FILES += \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/qcom/sm7225/onyx-go7/a615_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/sm7225/onyx-go7/a615_zap.mbn \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/qcom/sm7225/onyx-go7/adsp.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/sm7225/onyx-go7/adsp.mbn \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/qcom/sm7225/onyx-go7/modem.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/sm7225/onyx-go7/modem.mbn \
+    vendor/onyx/Go7ml/proprietary/vendor/firmware/qcom/sm7225/onyx-go7/venus.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/sm7225/onyx-go7/venus.mbn \
     vendor/onyx/Go7ml/proprietary/vendor/firmware/qcom/sm7225/onyx-go7/wlanmdsp.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/sm7225/onyx-go7/wlanmdsp.mbn \
 
